@@ -83,7 +83,7 @@ This is already somewhat better, but it is still too wordy if we want to increas
 
 ![Fourth Excel Test Run](images/FourthExcelTestRun.png)
 
-So now we have tested the algorithm with 8 test values. One of the test cases is expanded to show what it’s doing behind the scenes. Notice that we can also use the approximate comparison, as well as all the other comparison features that FitNesse provides.
+So now we have tested the algorithm with 8 test values. Notice that we can also use the approximate comparison, as well as all the other comparison features that FitNesse provides.
 
 You will have noticed the button `Calculate Cost Per Year` on `Sheet2`. This does exactly what the button suggests: calculate yearly costs based on monthly costs. That’s of course something you normally wouldn’t use a macro behind a button for, but it’s just to show the idea. 
 
@@ -115,4 +115,3 @@ We update the scenario to also check the yearly costs. For that, we add a third 
 |Close Excel|
 ```
 ![Fifth Excel Test Run](images/FifthExcelTestRun.png)
-
