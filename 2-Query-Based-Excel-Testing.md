@@ -38,8 +38,9 @@ The `Excel Query` fixture needs this reference as its first parameter – so it 
 
 ![Fibonacci Run 1](images/FibonacciRun1.png)
 
-If the third parameter is something else than useheaders (or missing) then the column name is Column followed by the column number, i.e. Column 1 for column A, Column 27 for column AA, etc. So then the query would be:
+If the third parameter is something else than useheaders (or missing) then the column name is `Column` followed by the column number, i.e. `Column 1` for column A, `Column 27` for column AA, etc. So then the query would be:
 
+```
 |query:Excel Query|$excel|C4:D8|
 |Column 3         |Column 4    |
 |Input            |Fibonacci   |
@@ -47,5 +48,6 @@ If the third parameter is something else than useheaders (or missing) then the c
 |1                |1           |
 |2                |1           |
 |3                |2           |
+```
 
 ![Fibonacci Run No Headers](images/FibonacciRunNoHeaders.png)
