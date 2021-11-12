@@ -81,5 +81,6 @@ Protect workbook with a password, then unprotect
 |ensure                          |workbook is protected|
 |unprotect workbook with password|secret               |
 |reject                          |workbook is protected|
+```
 
 ![Protection Run Part 1](images/ProtectionRunPart1.png) ![Protection Run Part 2](images/ProtectionRunPart2.png)
