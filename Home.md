@@ -5,6 +5,6 @@ For many companies, Excel is a quite popular "development environment". It is av
 
 Check out the following pages to learn more:
  * [Script based testing](1-Script-Based-Excel-Testing)
- * [Query based testing](1-Script-Based-Excel-Testing)
+ * [Query based testing](1-Query-Based-Excel-Testing)
  * [Managing protected sheets](3-Read-Only-And-Protected-Sheets)
  * [Reference](4-Reference)

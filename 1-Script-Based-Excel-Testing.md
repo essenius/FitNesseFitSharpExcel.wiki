@@ -1,8 +1,7 @@
 
 Let’s dive right into the details and show how the fixture works. We use a simple Excel sheet:
 
-![Example Sheet](images/ExampleSheet.png)
-
+<img src="images/ExampleSheet.png" alt="Exampl Sheet" width="40%"/>
 
 While [`plugins.properties`](../blob/master/plugins.properties) in this repo has the right settings to use the .NET Framework version of FitSharp, if you want to use FitNesse with multiple suites, then you can leave FitNesse's `plugins.properties` configured for .NET 5 (see e.g. the [Fibonacci Demo](../../FitNesseFitSharpFibonacciDemo)) and overrule three settings using `!define` statements.
 
