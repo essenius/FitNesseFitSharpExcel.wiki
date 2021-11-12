@@ -83,4 +83,4 @@ Protect workbook with a password, then unprotect
 |reject                          |workbook is protected|
 ```
 
-<img src="images/ProtectionRunPart1.png" alt="Protection Run Part 1" width="40%"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="images/ProtectionRunPart2.png" alt="Protection Run Part 2" width="40%"/>
+<img src="images/ProtectionRunPart1.png" alt="Protection Run Part 1" width="40%"/>&nbsp; &nbsp; &nbsp; &nbsp; <img src="images/ProtectionRunPart2.png" alt="Protection Run Part 2" width="40%"/>
