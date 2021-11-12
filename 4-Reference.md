@@ -125,7 +125,6 @@ Description:|Get the formula of a certain cell
 In:|cell address
 Out:|formula of the cell
 Example(s):|`\| check \| Formula of cell \| square \| =B13^2 \|`
-Note:|Different from `Value Of Cell` in that it returns the displayed text, not the actual value
 
 ||Last Cell
 --|:--
