@@ -1,6 +1,6 @@
 Workbooks can be made read-only, i.e. requiring a password to be able to change. If you open these normally, you would get a challenge dialog as follows:
 
-![Read-Only Worksheet Dialog](images/ReadOnlyWorksheetDialog.png)
+![Read-Only Worksheet Dialog](images/ReadOnlyWorksheetDialog.png| width=200)
 
 Of course, you do not want to get user dialogs when executing automated tests. That’s why there is a function Load Read Only which bypasses this dialog if there is a write protection. If your Excel workbook is read-only, then your SuiteSetup would look as follows:
 ```
@@ -83,4 +83,4 @@ Protect workbook with a password, then unprotect
 |reject                          |workbook is protected|
 ```
 
-![Protection Run Part 1](images/ProtectionRunPart1.png) ![Protection Run Part 2](images/ProtectionRunPart2.png)
+![Protection Run Part 1](images/ProtectionRunPart1.png| width=200) ![Protection Run Part 2](images/ProtectionRunPart2.png| width=200)
