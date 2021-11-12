@@ -7,8 +7,8 @@ It could be done via a script, but that would be cumbersome. We just want to spe
 SuiteSetup:
 
 ```
-!|script|Excel                |
-|Load   |ExcelFixtureTest.xlsm|
+!|script      |Excel                         |
+|Load Workbook|ExcelFixtureTest.xlsm|readonly|
 ```
 
 SuiteTeardown:
