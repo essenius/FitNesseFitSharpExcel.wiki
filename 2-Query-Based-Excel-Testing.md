@@ -1,6 +1,6 @@
 Sometimes a script or scenario is not what you are looking for. Rather, you just want to check if a certain range contains an expected set of values. For example, we want to validate that the range C4:C15 in below sheet indeed contains the first 11 Fibonacci numbers. 
 
-![Fibonacci Sheet](images/FibonacciSheet.png)
+<img src="images/FibonacciSheet.png" alt="Fibonacci Sheet" width="30%"/>
 
 It could be done via a script, but that would be cumbersome. We just want to specify the range of expected values. Let’s first do some refactoring of our test. Opening and closing the Excel sheet is something that can be shared between our tests, so we define a suite with a `SuiteSetup` and `SuiteTearDown` page that take care of opening and closing Excel as well as the workbook.
 
