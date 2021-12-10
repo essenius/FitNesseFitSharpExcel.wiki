@@ -8,3 +8,5 @@ Check out the following pages to learn more:
  * [Query based testing](2-Query-Based-Excel-Testing)
  * [Managing protected sheets](3-Read-Only-And-Protected-Sheets)
  * [Reference](4-Reference)
+
+[Acceptance Testing Wiki](https://github.com/essenius/AcceptanceTesting/wiki)
