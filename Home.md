@@ -9,4 +9,4 @@ Check out the following pages to learn more:
  * [Managing protected sheets](3-Read-Only-And-Protected-Sheets)
  * [Reference](4-Reference)
 
-[Acceptance Testing Wiki](https://github.com/essenius/AcceptanceTesting/wiki)
+[Acceptance Testing Wiki](../../AcceptanceTesting/wiki)
